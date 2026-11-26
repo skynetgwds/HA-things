@@ -3,8 +3,11 @@ blueprint:
   description: "Z2M blueprint for the <strong>Tuya 3-Button wireless remote switch
     TS0043</strong>.<br>  No MQTT topic or Helper needed. version 0.96: simplification
     in blueprint text<br>  Device info: [TS0043](https://www.zigbee2mqtt.io/devices/TS0043.html)
-    \n \n       .---.---.    SUPPORTED: \n       | x | 3 |    - single click \n       |---|---|
-    \   - double click \n       | 1 | 2 |    - long click \n       '---'---'\n"
+    \n \n
+    .---.---.---.    SUPPORTED: \n
+    | 1 | 2 | 3 |    - single click \n
+    '---'---'---'    - double click \n
+                     - long click \n"
   author: Gareth Steele
   homeassistant:
     min_version: 2025.3.0
